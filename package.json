@@ -1,0 +1,17 @@
+{
+  "name": "producer-consumer-synchronization-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive OS Producer-Consumer Synchronization Simulator with C POSIX Engine, Node.js/Express SSE Backend, and React Dashboard",
+  "scripts": {
+    "build:engine": "powershell -ExecutionPolicy Bypass -File scripts/build.ps1",
+    "build:frontend": "npm --prefix frontend run build",
+    "build": "npm run build:engine && npm run build:frontend",
+    "start": "node backend/server.js",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "test:c": "node tests/test_c_engine.mjs",
+    "test:e2e": "node tests/test_backend_e2e.mjs",
+    "test": "node tests/test_c_engine.mjs && node tests/test_backend_e2e.mjs"
+  }
+}
